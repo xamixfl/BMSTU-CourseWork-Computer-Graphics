@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-07",
+  "program_language": "C17",
+  "compiler": "GCC 14.2.0 MSYS2 UCRT64",
+  "flags": "-std=c17 -O3 -Wall -Wextra -Wpedantic -Werror -finput-charset=UTF-8 -DUNICODE -D_UNICODE -static",
+  "cpu": "11th Gen Intel Core i3-1115G4 @ 3.00GHz",
+  "physical_cores": 2,
+  "logical_processors": 4,
+  "ram_bytes": 8319700992,
+  "os": "Windows 11 Pro x64, 10.0.26200, build 26200",
+  "hardware_source": "Win32_Processor, Win32_OperatingSystem, Win32_ComputerSystem read during this session; runtime.json",
+  "protected_source_sha256": {
+    "code/build.ps1": "a658fad0f96977f33686e34951c8fc9bf4aad6cdbec503e5acaaa45c5df47ef7",
+    "code/README.md": "9dbc2721ac43f20f663a4ecc7a38d1ced3c7929c0b6d028f3c58428e9552a86d",
+    "code/src/frame.c": "fa6b4dde82709d8f3db810a50ee0d7b83ebb2dcc9831075c8d60f85ecb10c32a",
+    "code/src/frame.h": "6c3df953b10e256a7281089b7c9f644ca7cee2163be450496bc6e1d597bbdfd1",
+    "code/src/main.c": "f32b0cbc554b3ca374712ab4cde426450867ec144660669ca2b64875ebfa61d1",
+    "code/src/render.c": "ef179c6c55d8cc6700cbb730149c8315e9b6c22afa3955e1eefa89c82476ad29",
+    "code/src/render.h": "87ebf7f0ad17f95327bc40f9c5702515fbef9f3d4db565756dad772ed45613cf",
+    "code/src/scene.c": "1b4889b6a49b6cd65c40eea1dbec53b7adfdf78ed17e848d0860c379b722d585",
+    "code/src/scene.h": "30c5a3d56482a66be7e092c6c742f8b42b6120b4dfa4cc0e2a508b10498e1cab",
+    "report/intro.tex": "c48d510a96dc9a634d0c7b953d61dbfac8b0782ca04d68ad031e6e57fae61799",
+    "report/analytic_part.tex": "8da93450e2c0ba3e46856bf7412ca4faafb990d2986d01470bdef904053d50e7",
+    "report/preambula.tex": "e104316356aa964fe583c7444e9be7b8967abc434ab54a251e19cd0b7bcb01a9",
+    "report/design_part.tex": "5d4e1551766613f8184a27ac5d2c4cc88d726efd0a828167f18688bea328b6a6",
+    "report/title.pdf": "4dae8c913e41338a27bfb176a22b6ce934b9efc9f2bd6e59396241c2ed939f3e"
+  },
+  "measurement_scope": "Unmodified Frame.milliseconds; geometry preparation and pixel allocation excluded; view initialization and worker lifetime included",
+  "case_definition": "benchmark.c:make_scene",
+  "primary_results": "raw.csv",
+  "first_session": "initial-session/raw.csv (retained; not used in final table)",
+  "report_scope": "Introduction and analysis preserved byte for byte; constructor contains the six current schemes only",
+  "reference_example": {
+    "repository": "https://github.com/jur4ikoff/cg-coursework",
+    "commit": "4211df5bf51b92aac7353e09ad7741b5d678b373",
+    "use": "Section structure example only; no code or measured results copied"
+  },
+  "artifacts_sha256": {
+    "benchmark.c": "bf35ba466a69934feb9699963d7dd8fa42083e451794a2a17650abff84306853",
+    "raw.csv": "93c2b19c6d9979e4fb61cc51866b9b9aa82676af61a535bf60d6aef638c63245",
+    "runtime.json": "2c229836a0ada574b8a4e5e2e200c2f157ab00695155b51c3f1b957c54bee133",
+    "functional.csv": "32d414ce62f368dfe7db4b5f6e4baf0d629be6856a1e25bde283b9991ce2bf97",
+    "summary.csv": "d960da9d25cbb58b887fbd86dcae692d4d92a8043791958d10c0fc5f09a34113",
+    "analyze.py": "89b7775fdd7937e38cc4dfcaee10acee909c2b840d1df0359df05d73710717b3",
+    "build.ps1": "5d0fbe805e00099150aa9fe5ae3db59591b82603431b726ce2e3d1942c1e1e08",
+    "README.txt": "1f844b96822fbc02f50e0e38cc0102e0397b0b72f19620abf3aa85732d60cb5b",
+    "validation.json": "ed73da21a6c185e453a63c08b9b82c5f10c313c3dffbc02bec31e6aaeb526357",
+    "measurement.log": "4c5c9dfe8dea14f915934bbb39cfa46678e6d2f181cb23fc59d622ed9415debd"
+  },
+  "listing_excerpts": {
+    "report/listings/trace.c": "code/src/render.c, lines 278-307",
+    "report/listings/render-row.c": "code/src/render.c, lines 309-318"
+  }
+}

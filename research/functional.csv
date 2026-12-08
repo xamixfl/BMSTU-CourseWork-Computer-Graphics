@@ -1,0 +1,8 @@
+check,result,detail
+empty_scene,PASS,all_pixels_match_background
+zero_scale,PASS,rejected
+coincident_camera,PASS,rejected
+repeat_render,PASS,pixel_buffers_identical
+png_export,PASS,size_320x180
+light_change,PASS,pixel_buffer_changes
+transparent_to_matte,PASS,pixel_buffer_changes

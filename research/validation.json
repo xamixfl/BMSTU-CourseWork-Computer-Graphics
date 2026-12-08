@@ -1,0 +1,13 @@
+{
+  "measurements": 200,
+  "cases": 20,
+  "repeats": 10,
+  "pixel_hashes_stable": true,
+  "all_rows_used": true,
+  "power_states": [
+    0
+  ],
+  "object_ratio_1light": 15.22357930868391,
+  "light_ratio_128objects": 3.275965327269962,
+  "max_seconds_median": 6.9682714500000005
+}

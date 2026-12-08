@@ -1,0 +1,47 @@
+\clearpage
+\begingroup
+\titleformat{\section}{\raggedright\large\bfseries}{\thesection}{1em}{}
+\setlength{\parskip}{0pt}
+\captionsetup{labelsep=endash}
+\renewcommand{\figurename}{Рисунок}
+\section{Конструкторская часть}
+\label{sec:design-schemes}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\linewidth]{figures/design/idef-context.pdf}
+\caption{Контекстная диаграмма A--0 в нотации IDEF0~\cite{idef0-fips183}}
+\label{fig:idef-context}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\linewidth]{figures/design/idef-a0.pdf}
+\caption{Декомпозиция A0}
+\label{fig:idef-a0}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\linewidth]{figures/design/idef-a1.pdf}
+\caption{Декомпозиция A1: получение геометрии сцены}
+\label{fig:idef-a1}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.90\linewidth]{figures/design/idef-a3.pdf}
+\caption{Декомпозиция A3: построение и вывод изображения}
+\label{fig:idef-a3}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[height=0.80\textheight]{figures/design/pixel-flow.pdf}
+\caption{Алгоритм расчёта цвета пикселя}
+\label{fig:pixel-flow}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[height=0.80\textheight]{figures/design/frame-flow.pdf}
+\caption{Алгоритм расчёта кадра}
+\label{fig:frame-flow}
+\end{figure}
+\clearpage
+\endgroup

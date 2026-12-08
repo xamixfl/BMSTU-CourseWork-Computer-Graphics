@@ -1,5 +1,10 @@
 \input{preambula}
 \usepackage{pdfpages}
+\usepackage{listings}
+\newfontfamily\cyrillicfonttt[Script=Cyrillic]{Courier New}
+\hypersetup{hidelinks,pdftitle={Моделирование оформления театральной сцены},pdfauthor={Понарин А. А.}}
+\lstdefinestyle{coursecode}{language=C,basicstyle=\fontsize{10}{12}\selectfont\ttfamily,breaklines=true,columns=fullflexible,keepspaces=true,showstringspaces=false,numbers=left,numberstyle=\scriptsize,numbersep=7pt,frame=single,captionpos=t,aboveskip=0.5\baselineskip,belowskip=0.5\baselineskip}
+\renewcommand{\lstlistingname}{Листинг}
 
 \begin{document}
 	\includepdf[pages=1,pagecommand={\thispagestyle{empty}}]{title.pdf}
@@ -10,7 +15,7 @@
 	
 	\input{intro}
 	\input{analytic_part}
-	\input{design_part}
+	\input{design_schemes}
 	\input{tech_part}
 	\input{experimental_part}
 	\input{conclusion}

@@ -1,8 +1,16 @@
-\newpage
-\begin{center}
-\Large\bfseries ПРИЛОЖЕНИЕ А
-\end{center}
+\clearpage
+\begingroup
+\phantomsection
 \addcontentsline{toc}{section}{ПРИЛОЖЕНИЕ А}
-\vspace{1.5em}
+{\centering\normalsize\bfseries ПРИЛОЖЕНИЕ А\par}
+{\centering\normalsize\bfseries Фрагменты реализации расчёта изображения\par}
+\vspace{\baselineskip}
+\singlespacing
+\setcounter{lstlisting}{0}
+\renewcommand{\thelstlisting}{А.\arabic{lstlisting}}
+\lstinputlisting[style=coursecode,caption={Расчёт цвета пикселя},label={lst:trace}]{listings/trace.c}
 
-% Приложения будут добавлены позднее.
+\noindent\begin{minipage}{\linewidth}
+\lstinputlisting[style=coursecode,caption={Расчёт строки изображения},label={lst:render-row}]{listings/render-row.c}
+\end{minipage}
+\endgroup
