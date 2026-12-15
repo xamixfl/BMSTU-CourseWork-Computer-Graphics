@@ -5,13 +5,17 @@
 #include <stddef.h>
 #include <stdint.h>
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 #define SCENE_MAX_OBJECTS 128
 #define SCENE_MAX_LIGHTS 32
 #define DEGREES 0.01745329251994329577
 
 typedef struct { double x, y, z; } Vec3;
 
-static inline Vec3 vec(double x, double y, double z) { return (Vec3){x, y, z}; }
+static inline Vec3 vec(double x, double y, double z) { Vec3 value = {x, y, z}; return value; }
 static inline Vec3 add(Vec3 a, Vec3 b) { return vec(a.x + b.x, a.y + b.y, a.z + b.z); }
 static inline Vec3 sub(Vec3 a, Vec3 b) { return vec(a.x - b.x, a.y - b.y, a.z - b.z); }
 static inline Vec3 mul(Vec3 a, double s) { return vec(a.x * s, a.y * s, a.z * s); }
@@ -90,5 +94,9 @@ bool scene_add_object(Scene *scene, Model model);
 bool scene_add_light(Scene *scene);
 void scene_remove_object(Scene *scene, size_t index);
 void scene_remove_light(Scene *scene, size_t index);
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif

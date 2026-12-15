@@ -55,7 +55,7 @@ uint32_t rgb_screen(Vec3 linear)
            screen_channel(linear.z);
 }
 
-/* Each builder uses a bounded staging buffer, then publishes an exact-sized mesh. */
+
 typedef struct {
     Vec3 vertices[256];
     Face faces[512];
@@ -81,7 +81,6 @@ static void quad(MeshBuilder *mesh, unsigned a, unsigned b, unsigned c, unsigned
     triangle(mesh, a, c, d, slot);
 }
 
-/* The origin lies at the center of the lower face, except for the stage floor. */
 static void box(MeshBuilder *mesh, double width, double depth, double bottom, double top)
 {
     double x = width / 2, y = depth / 2;
@@ -129,7 +128,7 @@ static void stairs(MeshBuilder *mesh)
         unsigned d = vertex(mesh, -half_width, y + run, z);
         quad(mesh, lower_left, lower_right, b, a, 0);
         quad(mesh, a, b, c, d, 0);
-        /* Side profiles have the same edges as the treads and risers. */
+        
         triangle(mesh, base_left, a, d, 0);
         triangle(mesh, base_right, c, b, 0);
         if (i > 0) {

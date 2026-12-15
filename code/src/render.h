@@ -3,6 +3,10 @@
 
 #include "scene.h"
 
+#ifdef __cplusplus
+extern "C" {
+#endif
+
 typedef struct {
     Vec3 origin, direction;
 } Ray;
@@ -58,5 +62,9 @@ void render_row(const RenderView *view, RayScratch *scratch,
                 uint32_t *pixels, int width, int height, int y);
 bool scene_pick(const ModelLibrary *library, const Scene *scene, double u, double v,
                 double aspect, size_t *object);
+
+#ifdef __cplusplus
+}
+#endif
 
 #endif

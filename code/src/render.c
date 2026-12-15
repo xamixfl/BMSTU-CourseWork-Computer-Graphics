@@ -145,7 +145,6 @@ static Ray camera_ray(const RenderView *view, double u, double v, double aspect)
     return ray;
 }
 
-/* Two-sided Möller–Trumbore. Evaluate t first using the scalar triple product. */
 static bool intersect(Ray ray, const WorldTriangle *triangle,
                       double minimum, double maximum, Hit *hit)
 {
@@ -202,7 +201,6 @@ static bool duplicate_hit(const World *world, const Hit *hits, size_t index)
     return false;
 }
 
-/* An opaque surface ends the shadow segment. Transparent surfaces are all counted. */
 static double light_visibility(const RenderView *view, RayScratch *scratch,
                                Vec3 point, Vec3 geometric_normal, Vec3 light_position)
 {
