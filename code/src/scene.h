@@ -13,14 +13,41 @@ extern "C" {
 #define SCENE_MAX_LIGHTS 32
 #define DEGREES 0.01745329251994329577
 
-typedef struct { double x, y, z; } Vec3;
+typedef struct {
+    double x, y, z;
+} Vec3;
 
-static inline Vec3 vec(double x, double y, double z) { Vec3 value = {x, y, z}; return value; }
-static inline Vec3 add(Vec3 a, Vec3 b) { return vec(a.x + b.x, a.y + b.y, a.z + b.z); }
-static inline Vec3 sub(Vec3 a, Vec3 b) { return vec(a.x - b.x, a.y - b.y, a.z - b.z); }
-static inline Vec3 mul(Vec3 a, double s) { return vec(a.x * s, a.y * s, a.z * s); }
-static inline Vec3 product(Vec3 a, Vec3 b) { return vec(a.x * b.x, a.y * b.y, a.z * b.z); }
-static inline double dot(Vec3 a, Vec3 b) { return a.x * b.x + a.y * b.y + a.z * b.z; }
+static inline Vec3 vec(double x, double y, double z)
+{
+    Vec3 value = { x, y, z };
+    return value;
+}
+
+static inline Vec3 add(Vec3 a, Vec3 b)
+{
+    return vec(a.x + b.x, a.y + b.y, a.z + b.z);
+}
+
+static inline Vec3 sub(Vec3 a, Vec3 b)
+{
+    return vec(a.x - b.x, a.y - b.y, a.z - b.z);
+}
+
+static inline Vec3 mul(Vec3 a, double s)
+{
+    return vec(a.x * s, a.y * s, a.z * s);
+}
+
+static inline Vec3 product(Vec3 a, Vec3 b)
+{
+    return vec(a.x * b.x, a.y * b.y, a.z * b.z);
+}
+
+static inline double dot(Vec3 a, Vec3 b)
+{
+    return a.x * b.x + a.y * b.y + a.z * b.z;
+}
+
 static inline Vec3 cross(Vec3 a, Vec3 b)
 {
     return vec(a.y * b.z - a.z * b.y, a.z * b.x - a.x * b.z, a.x * b.y - a.y * b.x);
@@ -31,12 +58,21 @@ Vec3 rgb_linear(uint32_t rgb);
 uint32_t rgb_screen(Vec3 linear);
 
 typedef enum {
-    MODEL_STAGE, MODEL_BACKDROP, MODEL_WING, MODEL_PLATFORM,
-    MODEL_STAIRS, MODEL_COLUMN, MODEL_PANEL, MODEL_MIC, MODEL_COUNT
+    MODEL_STAGE,
+    MODEL_BACKDROP,
+    MODEL_WING,
+    MODEL_PLATFORM,
+    MODEL_STAIRS,
+    MODEL_COLUMN,
+    MODEL_PANEL,
+    MODEL_MIC,
+    MODEL_COUNT
 } Model;
 
 typedef enum { FINISH_MATTE, FINISH_GLOSS, FINISH_GLASS, FINISH_COUNT } Finish;
-typedef struct { double kd, ks, shine, alpha; } Material;
+typedef struct {
+    double kd, ks, shine, alpha;
+} Material;
 
 typedef struct {
     unsigned vertex[3];
@@ -49,7 +85,9 @@ typedef struct {
     size_t vertex_count, face_count;
 } Mesh;
 
-typedef struct { Mesh meshes[MODEL_COUNT]; } ModelLibrary;
+typedef struct {
+    Mesh meshes[MODEL_COUNT];
+} ModelLibrary;
 
 typedef struct {
     Vec3 position, rotation, scale;
@@ -67,7 +105,10 @@ typedef struct {
     unsigned id;
 } Spotlight;
 
-typedef struct { Vec3 eye, target; double vertical_fov; } Camera;
+typedef struct {
+    Vec3 eye, target;
+    double vertical_fov;
+} Camera;
 
 typedef struct {
     Object objects[SCENE_MAX_OBJECTS];

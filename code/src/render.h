@@ -58,8 +58,8 @@ void world_free(World *world);
 void render_view_init(RenderView *view, const World *world, const Scene *scene);
 bool ray_scratch_init(RayScratch *scratch, const World *world);
 void ray_scratch_free(RayScratch *scratch);
-void render_row(const RenderView *view, RayScratch *scratch,
-                uint32_t *pixels, int width, int height, int y);
+void render_row(const RenderView *view, RayScratch *scratch, uint32_t *pixels, int width,
+                int height, int y);
 bool scene_pick(const ModelLibrary *library, const Scene *scene, double u, double v,
                 double aspect, size_t *object);
 
