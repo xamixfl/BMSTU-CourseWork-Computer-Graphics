@@ -1,4 +1,41 @@
+# Локальные настройки и сборка
+.vscode/
+.idea/
+/build/
+CMakeUserPresets.json
+__pycache__/
+*.pyc
+.venv/
+
+# Вспомогательные файлы LaTeX
 *.toc
 *.aux
 *.out
 *.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+
+# Локальные запуски стенда
+/research/build/
+/research/archive-*/
+/research/attempts/
+/research/initial-session/
+/research/background-load.csv
+/research/baseline-load.json
+/research/conditions-policy.json
+/research/load-summary.json
+/research/runtime.json
+/research/provenance.json
+/research/validation.json
+/research/functional.csv
+/research/demo.png
+
+# Дополнительные результаты analyze.py
+/report/figures/research/render-time.pdf
+/report/figures/research/render-time.png
+/report/generated/research-conclusion.tex
+/report/generated/research-environment.tex
+/report/generated/research-results.tex
+/report/generated/final-research-result.tex
