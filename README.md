@@ -1,5 +1,10 @@
 # Сценограф
 
+![C17](https://img.shields.io/badge/C-17-526EA5?style=for-the-badge&logo=c&logoColor=white)
+![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Qt 6.4+](https://img.shields.io/badge/Qt-6.4%2B-218C53?style=for-the-badge&logo=qt&logoColor=white)
+![CMake 3.21+](https://img.shields.io/badge/CMake-3.21%2B-B53A44?style=for-the-badge&logo=cmake&logoColor=white)
+
 **МГТУ им. Н. Э. Баумана · ИУ7 · Курсовая работа по компьютерной графике**
 
 Тема работы — «Моделирование оформления театральной сцены».
